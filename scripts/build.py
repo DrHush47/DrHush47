@@ -31,7 +31,7 @@ PANEL_X = 482.4
 FONT_SIZE = 16
 CHAR_W = 9.6
 LINE_H = 20.0
-COLS = 53  # characters per value line; headers are one wider
+COLS = 54  # characters per value line; headers are one wider; 53->54 so the CLI row with Codex keeps >=2 dot leaders
 PANEL_PAD = 24.0  # breathing room above and below the panel
 BASELINE = LINE_H * 0.75  # baseline inside a 20px line box
 

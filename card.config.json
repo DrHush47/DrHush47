@@ -26,6 +26,7 @@
     "asciiCols": 88,
     "asciiFontSize": 8,
     "panelX": 482.4,
+    "panelCols": 54,
     "panelFontSize": 16,
     "panelNote": "The text panel is vertically centred; the card only grows when the panel needs more room than the portrait."
   }
